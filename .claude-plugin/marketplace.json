@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "charsheet-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Describe your tabletop character, get a printable character sheet. Install via /plugin marketplace add isatimur/charsheet-md or npx skills add isatimur/charsheet-md.",
+  "plugins": [
+    {
+      "name": "charsheet-md",
+      "source": "./",
+      "description": "charsheet-md skill: a character description → JSON → validate → theme previews → a printable character sheet.",
+      "homepage": "https://isatimur.github.io/charsheet-md/",
+      "license": "MIT",
+      "keywords": ["character-sheet", "tabletop", "rpg", "agent-skill"]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>charsheet</title>
+  <rect width="64" height="64" rx="12" fill="#7a1517"/>
+  <g fill="none" stroke="#f3e7cb" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M32 8 52 20v24L32 56 12 44V20Z"/>
+    <path d="M32 8 12 44h40ZM12 20l20 14 20-14M32 34v22"/>
+  </g>
+</svg>

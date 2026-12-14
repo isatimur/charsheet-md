@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Charsheet",
+      "description": "Describe your tabletop character, get a printable character sheet.",
+      "skills": ["charsheet-md"]
+    }
+  ]
+}

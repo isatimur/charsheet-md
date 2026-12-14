@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "charsheet-md",
+  "displayName": "Charsheet",
+  "version": "0.1.0",
+  "description": "Describe your tabletop character, get a printable character sheet. One HTML file, print-ready, with themes. Install: /plugin marketplace add isatimur/charsheet-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/charsheet-md/",
+  "repository": "https://github.com/isatimur/charsheet-md",
+  "license": "MIT",
+  "keywords": ["character-sheet", "tabletop", "rpg", "print", "agent-skill", "claude-code", "claude-skill"]
+}

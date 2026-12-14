@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سلمى الريحاني</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--page-w:210mm;--page-h:297mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#cfc8bb;min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:32px;padding:32px 16px}
+.page{position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;background:var(--paper);color:var(--ink);
+  font-family:var(--body);font-size:calc(var(--scale,1) * 9.4pt);line-height:1.28;overflow-wrap:anywhere;box-shadow:0 1px 2px rgba(0,0,0,.1),0 16px 40px rgba(0,0,0,.2)}
+.page-in{position:absolute;inset:calc(var(--pad) + .9em) var(--pad) var(--pad);display:flex;flex-direction:column;gap:1.05em;overflow:hidden}
+.page-in>*{flex:none}
+.top{display:flex;flex-direction:column;gap:.8em}
+.doc-title{font-family:var(--disp);text-align:center;line-height:1}
+.ids{display:grid;grid-template-columns:repeat(6,1fr);gap:.4em 1.6em}
+.ids .f-name{grid-column:span 4}
+.ids .f-lvl{grid-column:span 2}
+.ids .f-wide{grid-column:1/-1}
+.ids .f-half{grid-column:span 3}
+.f{display:flex;align-items:baseline;gap:.5em;border-bottom:.08em solid var(--line);min-height:1.9em;min-width:0}
+.f b{font-family:var(--label);font-weight:inherit;flex:none}
+.f i{font-style:normal;font-family:var(--hand);font-size:var(--hand-size,1.2em);line-height:1.1;min-width:0}
+.cols{display:grid;grid-template-columns:30% 1fr;gap:1.4em;flex:1 1 auto;min-height:0}
+.side,.main{display:flex;flex-direction:column;gap:1.25em;min-height:0}
+.box{position:relative;border:var(--bw) solid var(--line);background:var(--boxbg);padding:1.35em .8em .7em}
+.rib{position:absolute;top:-.8em;left:.7em;font-family:var(--disp);font-weight:700;font-size:1em;line-height:1.1;margin:0}
+.rib span{display:block;padding:.18em .85em .22em}
+.ab{display:grid;grid-template-columns:1fr 2.3em 2.5em;align-items:center;height:2.3em;border:var(--bw) solid var(--line);background:var(--paper);margin-top:.35em}
+.ab:first-of-type{margin-top:0}
+.ab>*{display:flex;align-items:center;justify-content:center;height:100%;min-width:0}
+.ab-n{justify-content:flex-start;padding-inline:.5em;font-family:var(--label);overflow:hidden}
+.ab-s{font-family:var(--hand);font-size:1.3em;border-inline-start:.08em solid var(--line)}
+.ab-m{font-family:var(--hand);font-size:1.15em;border-inline-start:.08em solid var(--line)}
+.ab-m,.sk-t,.gr>span:nth-child(n+3){direction:ltr;unicode-bidi:isolate}
+.ab-note{font-size:.78em;color:var(--muted);margin-top:.5em;text-align:center}
+.portrait{display:flex;flex-direction:column;gap:.35em;flex:1 1 auto;min-height:9em}
+.frame{flex:1;border:var(--bw) double var(--line);background:var(--boxbg);position:relative;min-height:8em}
+.frame::before,.frame::after{content:"";position:absolute;width:1.2em;height:1.2em;border:.14em solid var(--accent)}
+.frame::before{top:.4em;left:.4em;border-right:0;border-bottom:0}
+.frame::after{bottom:.4em;right:.4em;border-left:0;border-top:0}
+.portrait figcaption{text-align:center;font-size:.78em;color:var(--muted);font-family:var(--label);letter-spacing:.1em;text-transform:uppercase}
+.hpline{display:flex;justify-content:space-between;gap:1em;align-items:baseline;margin-bottom:.6em}
+.hpline .f{flex:1;min-height:1.7em}
+.boxes{display:flex;flex-wrap:wrap;gap:.28em}
+.tk{display:inline-block;flex:none;width:1.05em;height:1.05em;border:.13em solid var(--ink);background:var(--paper);border-radius:var(--tk-r,0)}
+.tk.on{background:var(--accent);border-color:var(--accent)}
+.hp-note{font-size:.76em;color:var(--muted);margin-top:.4em}
+.stats{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:.7em}
+.stat{border:var(--bw) solid var(--line);background:var(--boxbg);text-align:center;padding:.4em .3em .45em;min-width:0}
+.stat b{display:block;font-family:var(--label);font-weight:inherit;font-size:.82em;letter-spacing:.04em}
+.stat i{display:block;font-style:normal;font-family:var(--hand);font-size:1.45em;line-height:1.15;min-height:1.15em}
+.trk{display:flex;align-items:center;justify-content:space-between;gap:.8em;min-height:1.75em;border-bottom:.06em dotted var(--line)}
+.trk:last-child{border-bottom:0}
+.trk b{font-family:var(--label);font-weight:inherit}
+.trk .boxes{justify-content:flex-end}
+.sk{display:grid;grid-template-columns:1fr 5em 2.6em;align-items:center;gap:.5em;min-height:1.95em;border-bottom:.06em solid var(--line)}
+.sk:last-child{border-bottom:0}
+.main .sks{flex:1 1 auto;display:flex;flex-direction:column;min-height:0}
+.main .sks .sk{flex:1 1 0;min-height:1.95em}
+.sk-a{font-size:.8em;color:var(--muted);text-align:center;font-family:var(--label);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.sk-t{font-family:var(--hand);text-align:center;font-size:1.1em}
+.sk-h{font-size:.72em;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;font-family:var(--label)}
+.orn{height:3.4em;opacity:.8;margin-top:auto}
+.orn svg{display:block;width:100%;height:100%}
+.gear{display:flex;flex-direction:column}
+.gr{display:grid;grid-template-columns:1.5em 1fr 3em 5.5em;align-items:center;gap:.5em;min-height:1.95em;border-bottom:.06em solid var(--line)}
+.gr-h{white-space:nowrap;min-height:1.6em;font-size:.74em;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;font-family:var(--label)}
+.gr>span:nth-child(3),.gr>span:nth-child(4){text-align:center;font-family:var(--hand)}
+.gr-h>span:nth-child(3),.gr-h>span:nth-child(4){font-family:var(--label)}
+.gr small{color:var(--muted);font-size:.8em;margin-inline-start:.4em}
+.gr-t{border-bottom:0;border-top:var(--bw) solid var(--line);margin-top:.2em;font-family:var(--label)}
+.gr-t span:nth-child(2){text-align:end;padding-inline-end:.3em}
+.over{color:var(--accent);font-weight:700}
+.pw{padding:.45em 0 .5em;border-bottom:.06em solid var(--line)}
+.pw:last-child{border-bottom:0}
+.pw-h{display:flex;align-items:baseline;gap:.7em}
+.pw-h b{font-family:var(--label);font-weight:700}
+.pw-k{font-size:.76em;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-family:var(--label)}
+.pw-c{margin-inline-start:auto;font-family:var(--hand)}
+.pw p{margin-top:.1em}
+.pw-blank{height:3.6em}
+.notes{flex:1 1 auto;min-height:6em;display:flex;flex-direction:column}
+.nl{flex:1 1 auto;line-height:1.75;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent calc(1.75em - .06em),var(--line) calc(1.75em - .06em),var(--line) 1.75em)}
+.notes p+p{margin-top:0}
+.pf{position:absolute;left:var(--pad);right:var(--pad);bottom:calc(var(--pad) * .38);display:flex;justify-content:space-between;font-size:.72em;color:var(--muted);font-family:var(--label);letter-spacing:.06em}
+.cont-h{font-family:var(--disp);font-size:1.4em;text-align:center;line-height:1.1}
+.cont-h small{display:block;font-size:.55em;margin-top:.3em;color:var(--muted);font-family:var(--label);letter-spacing:.1em;text-transform:uppercase}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview .page{zoom:.46}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+.previews{display:flex;flex-wrap:wrap;gap:28px;justify-content:center;align-items:flex-start}
+@media print{
+  html,body{width:var(--page-w)}
+  body{background:none;padding:0;display:block;min-height:0}
+  .page{box-shadow:none;break-after:page;page-break-after:always}
+  .page:last-child{break-after:auto;page-break-after:auto}
+}
+
+.theme-datapad{--paper:#eef3f2;--boxbg:#f8fbfa;--ink:#0c2b30;--muted:#4c6d71;--line:#0f6f6e;--accent:#0f7c7a;--amber:#d98200;--bw:.09em;--tk-r:.12em;
+  --disp:"Chakra Petch","Eurostile","Arial Narrow",sans-serif;--label:"Chakra Petch","Eurostile","Arial Narrow",sans-serif;--body:"IBM Plex Mono","SF Mono",Menlo,monospace;--hand:"IBM Plex Mono","SF Mono",Menlo,monospace;--hand-size:1.05em}
+.theme-datapad .page{background:linear-gradient(rgba(15,111,110,.07) .08em,transparent .08em) 0 0/100% 4mm,linear-gradient(90deg,rgba(15,111,110,.07) .08em,transparent .08em) 0 0/4mm 100%,var(--paper)}
+.theme-datapad .doc-title{font-size:1.9em;font-weight:700;letter-spacing:.34em;text-transform:uppercase;text-align:start;padding:.2em .6em;background:var(--ink);color:#e9fffb;clip-path:polygon(0 0,calc(100% - 1.1em) 0,100% 100%,0 100%);border-inline-start:.5em solid var(--amber)}
+.theme-datapad .rib{top:-.7em;left:0;font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:.82em;color:#fff}
+.theme-datapad .rib span{background:var(--accent);padding:.2em 1.4em .2em .8em;clip-path:polygon(0 0,100% 0,calc(100% - .7em) 100%,0 100%)}
+.theme-datapad .box{border-radius:0 1.2em 0 1.2em;border-width:.09em;padding-top:1.5em}
+.theme-datapad .ab{border-radius:0 .7em 0 .7em;background:#fff;height:2.4em}
+.theme-datapad .ab-n{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.85em;color:var(--accent)}
+.theme-datapad .ab-s{font-weight:600;font-size:1.2em}
+.theme-datapad .ab-m{background:var(--ink);color:#e9fffb;font-weight:600;border-color:var(--ink)}
+.theme-datapad .stat{border-radius:0 .8em 0 .8em;background:#fff}
+.theme-datapad .stat i{font-weight:600;color:var(--amber);font-size:1.3em}
+.theme-datapad .frame{border:.09em solid var(--accent);border-radius:0 1.2em 0 1.2em;background:repeating-linear-gradient(45deg,transparent 0 .4em,rgba(15,111,110,.07) .4em .8em)}
+.theme-datapad .frame::before,.theme-datapad .frame::after{border-color:var(--amber)}
+.theme-datapad .orn{display:none}
+.theme-datapad .gr-h,.theme-datapad .sk-h{letter-spacing:.14em}
+.theme-datapad .pw-h b{text-transform:uppercase;letter-spacing:.1em;color:var(--accent);font-weight:700}
+.theme-datapad .pw-c{color:var(--amber);font-weight:600}
+.theme-datapad .tk.on{background:var(--amber);border-color:var(--amber)}
+.theme-datapad .cont-h{letter-spacing:.2em;text-transform:uppercase}
+
+</style>
+</head>
+<body>
+<div class="sheet theme-datapad" style="--w:210mm;--h:297mm;--pad:10.92mm;display:contents"><section class="page p1"><div class="page-in"><header class="top"><h1 class="doc-title"><span>ورقة الشخصية</span></h1><div class="ids"><div class="f f-name"><b>الاسم</b><i dir="rtl">سلمى الريحاني</i></div><div class="f f-lvl"><b>المستوى</b><i dir="auto">4</i></div><div class="f f-wide"><b>الفكرة</b><i dir="rtl">عشّابة تجوب طرق القوافل القديمة</i></div><div class="f f-half"><b>الأصل</b><i dir="rtl">ابنة الواحة</i></div><div class="f f-half"><b>المهنة</b><i dir="rtl">عشّابة</i></div></div></header><div class="cols"><aside class="side"><div class="box abil"><h2 class="rib "><span>القدرات</span></h2><div class="ab"><span class="ab-n" dir="auto">القوة</span><span class="ab-s">9</span><span class="ab-m">−1</span></div><div class="ab"><span class="ab-n" dir="auto">الرشاقة</span><span class="ab-s">14</span><span class="ab-m">+2</span></div><div class="ab"><span class="ab-n" dir="auto">الصبر</span><span class="ab-s">13</span><span class="ab-m">+1</span></div><div class="ab"><span class="ab-n" dir="auto">الفطنة</span><span class="ab-s">16</span><span class="ab-m">+3</span></div><div class="ab"><span class="ab-n" dir="auto">الحضور</span><span class="ab-s">12</span><span class="ab-m">+1</span></div></div><figure class="portrait"><div class="frame"></div><figcaption>الصورة</figcaption></figure></aside><div class="main"><div class="box hp"><h2 class="rib "><span>نقاط الحياة</span></h2><div class="hpline"><div class="f "><b>نقاط الحياة</b><i dir="auto">24</i></div><div class="f "><b>الحالية</b><i dir="auto">20</i></div></div><div class="boxes"><i class="tk on"></i><i class="tk on"></i><i class="tk on"></i><i class="tk on"></i><i class="tk on"></i><i class="tk on"></i><i class="tk on"></i><i class="tk on"></i><i class="tk on"></i><i class="tk on"></i><i class="tk"></i><i class="tk"></i></div><p class="hp-note">1 box = 2</p></div><div class="stats" style="--n:2"><div class="stat"><b dir="auto">الحماية</b><i dir="auto">12</i></div><div class="stat"><b dir="auto">السرعة</b><i dir="auto">30</i></div></div><div class="box trks"><h2 class="rib "><span>الموارد</span></h2><div class="trk"><b dir="auto">أعشاب الشفاء</b><span class="boxes"><i class="tk on"></i><i class="tk"></i><i class="tk"></i><i class="tk"></i><i class="tk"></i></span></div><div class="trk"><b dir="auto">قِرَب الماء</b><span class="boxes"><i class="tk"></i><i class="tk"></i><i class="tk"></i><i class="tk"></i></span></div></div><div class="box sks"><h2 class="rib "><span>المهارات</span></h2><div class="sk"><span dir="auto">معرفة النباتات</span><span class="sk-a" dir="auto">الفطنة</span><span class="sk-t">+6</span></div><div class="sk"><span dir="auto">التتبّع</span><span class="sk-a" dir="auto">الرشاقة</span><span class="sk-t">+3</span></div><div class="sk"><span dir="auto">التفاوض</span><span class="sk-a" dir="auto">الحضور</span><span class="sk-t">+3</span></div><div class="sk"><span>&nbsp;</span><span class="sk-a"></span><span class="sk-t"></span></div><div class="sk"><span>&nbsp;</span><span class="sk-a"></span><span class="sk-t"></span></div><div class="sk"><span>&nbsp;</span><span class="sk-a"></span><span class="sk-t"></span></div><div class="sk"><span>&nbsp;</span><span class="sk-a"></span><span class="sk-t"></span></div><div class="sk"><span>&nbsp;</span><span class="sk-a"></span><span class="sk-t"></span></div><div class="sk"><span>&nbsp;</span><span class="sk-a"></span><span class="sk-t"></span></div><div class="sk"><span>&nbsp;</span><span class="sk-a"></span><span class="sk-t"></span></div><div class="sk"><span>&nbsp;</span><span class="sk-a"></span><span class="sk-t"></span></div><div class="sk"><span>&nbsp;</span><span class="sk-a"></span><span class="sk-t"></span></div><div class="sk"><span>&nbsp;</span><span class="sk-a"></span><span class="sk-t"></span></div><div class="sk"><span>&nbsp;</span><span class="sk-a"></span><span class="sk-t"></span></div></div></div></div><div class="orn"><svg viewBox="0 0 600 60" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M0 52 L40 30 L62 40 L110 8 L150 36 L178 24 L230 50 L262 34 L300 52"/><path d="M110 8 L96 26 M110 8 L124 30 M62 40 L70 52 M150 36 L140 50"/><path d="M300 52 L338 40 L356 46 L392 38 L430 50 L470 46 L520 52 L600 50"/><path d="M392 38 V24 H398 V28 H404 V24 H410 V28 H416 V24 H422 V38 M398 34 H404 M410 34 H416"/><path d="M20 58 H580" stroke-dasharray="1 5"/></g></svg></div></div><footer class="pf"><span dir="auto">سلمى الريحاني</span><span>صفحة 1 / 2</span></footer></section>
+<section class="page p2"><div class="page-in"><div class="box gear"><h2 class="rib "><span>العتاد</span></h2><div class="gr gr-h"><span></span><span>الغرض</span><span>العدد</span><span>الوزن</span></div><div class="gr"><i class="tk"></i><span dir="auto">منجل صغير</span><span>1</span><span>1</span></div><div class="gr"><i class="tk"></i><span dir="auto">حقيبة أعشاب</span><span>1</span><span>2</span></div><div class="gr"><i class="tk"></i><span dir="auto">خيمة خفيفة</span><span>1</span><span>4</span></div><div class="gr"><i class="tk"></i><span dir="auto">تمر مجفف<small>أيام</small></span><span>5</span><span>2.5</span></div><div class="gr"><i class="tk"></i><span>&nbsp;</span><span></span><span></span></div><div class="gr"><i class="tk"></i><span>&nbsp;</span><span></span><span></span></div><div class="gr"><i class="tk"></i><span>&nbsp;</span><span></span><span></span></div><div class="gr"><i class="tk"></i><span>&nbsp;</span><span></span><span></span></div><div class="gr"><i class="tk"></i><span>&nbsp;</span><span></span><span></span></div><div class="gr"><i class="tk"></i><span>&nbsp;</span><span></span><span></span></div><div class="gr gr-t"><span></span><span>المحمول</span><span></span><span class="">9.5 / 60 كغ</span></div></div><div class="box pws"><h2 class="rib "><span>القوى</span></h2><div class="pw"><div class="pw-h"><b dir="auto">شاي الفجر</b><span class="pw-k" dir="auto">قدرة</span><span class="pw-c" dir="auto">عشبة واحدة</span></div><p dir="auto">تعالج حليفًا من التعب. يستعيد قدرًا من نقاط الحياة عند أول ضوء.</p></div><div class="pw"><div class="pw-h"><b dir="auto">درب النجوم</b><span class="pw-k" dir="auto">سمة</span></div><p dir="auto">تجد طريقك ليلًا ما دامت النجوم ظاهرة.</p></div></div><div class="box notes"><h2 class="rib "><span>ملاحظات</span></h2><div class="nl"><p dir="auto">تحمل رسالة إلى شيخ الواحة الشرقية. لا تفتحها.</p></div></div></div><footer class="pf"><span dir="auto">سلمى الريحاني</span><span>صفحة 2 / 2</span></footer></section></div>
+<script>(function(){function over(p){var b=p.querySelector('.page-in');if(b.scrollHeight>b.clientHeight+1||b.scrollWidth>b.clientWidth+1)return true;var x=p.querySelectorAll('.box,.notes');for(var i=0;i<x.length;i++)if(x[i].scrollHeight>x[i].clientHeight+1)return true;return false}
+function fit(){var bad=0;document.querySelectorAll('.page').forEach(function(p){var s=1;p.style.setProperty('--scale','1');while(over(p)&&s>0.56){s=Math.round((s-0.03)*100)/100;p.style.setProperty('--scale',String(s));}p.setAttribute('data-scale',String(s));if(over(p))bad++;});document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/charsheet-md/main/schema/charsheet-md.schema.json",
+  "name": "Dot Marlowe",
+  "concept": "The Comet Courier, fastest person in Brightwater",
+  "ancestry": "Human, mostly",
+  "calling": "Speedster",
+  "level": 4,
+  "abilities": [
+    { "name": "Zip", "score": 5 },
+    { "name": "Punch", "score": 2 },
+    { "name": "Smarts", "score": 3 },
+    { "name": "Heart", "score": 4 },
+    { "name": "Style", "score": 4 }
+  ],
+  "modifier": { "base": 0, "divisor": 1, "round": "down" },
+  "hp": { "max": 18, "current": 18 },
+  "stats": [
+    { "name": "Dodge", "value": "9" },
+    { "name": "Hero points", "value": "3" },
+    { "name": "Fame", "value": "Local" }
+  ],
+  "trackers": [
+    { "name": "Hero points", "max": 5, "used": 2 },
+    { "name": "Sidekick snacks", "max": 4, "used": 0 }
+  ],
+  "skills": [
+    { "name": "Run like mad", "ability": "Zip", "rank": 2 },
+    { "name": "Quip", "ability": "Style", "rank": 1 },
+    { "name": "Rescue", "ability": "Heart", "rank": 2 },
+    { "name": "Gadgets", "ability": "Smarts", "rank": 0 }
+  ],
+  "gear": [
+    { "name": "Rocket skates", "qty": 1, "weight": 3 },
+    { "name": "Lucky red scarf", "qty": 1, "weight": 0.3 },
+    { "name": "Grapple belt", "qty": 1, "weight": 2 }
+  ],
+  "capacity": 20,
+  "weightUnit": "kg",
+  "powers": [
+    { "name": "Blur", "kind": "Power", "cost": "1 hero point", "text": "Move anywhere in sight before anyone can act. Foes get no reaction." },
+    { "name": "Catchphrase", "kind": "Style", "text": "Shout it. Allies who hear it gain a reroll once per scene." }
+  ],
+  "notes": "Rival: Baron Gearwhistle. Secret identity known to Grandma only.",
+  "portrait": true,
+  "theme": "pulp",
+  "paper": "a4",
+  "lang": "en"
+}

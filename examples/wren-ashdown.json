@@ -1,0 +1,58 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/charsheet-md/main/schema/charsheet-md.schema.json",
+  "name": "Wren Ashdown",
+  "concept": "Hedge-warden who guards the old drovers' roads",
+  "ancestry": "Marsh-folk",
+  "calling": "Warden",
+  "level": 5,
+  "abilities": [
+    { "name": "Brawn", "score": 16 },
+    { "name": "Grace", "score": 18 },
+    { "name": "Stamina", "score": 14 },
+    { "name": "Wits", "score": 12 },
+    { "name": "Insight", "score": 15 },
+    { "name": "Presence", "score": 10 }
+  ],
+  "hp": { "max": 42, "current": 31 },
+  "stats": [
+    { "name": "Guard", "value": "16" },
+    { "name": "Initiative", "value": "+4" },
+    { "name": "Pace", "value": "30 ft" }
+  ],
+  "trackers": [
+    { "name": "Hunter's focus", "max": 4, "used": 1 },
+    { "name": "Lantern oil", "max": 6, "used": 2 },
+    { "name": "Rest charges", "max": 3, "used": 0 }
+  ],
+  "skills": [
+    { "name": "Tracking", "ability": "Insight", "rank": 3 },
+    { "name": "Archery", "ability": "Grace", "rank": 3 },
+    { "name": "Stealth", "ability": "Grace", "rank": 2 },
+    { "name": "Survival", "ability": "Insight", "rank": 2 },
+    { "name": "Climbing", "ability": "Brawn", "rank": 1 },
+    { "name": "Herb-lore", "ability": "Wits", "rank": 2 },
+    { "name": "Parley", "ability": "Presence", "rank": 0 }
+  ],
+  "gear": [
+    { "name": "Yew longbow", "qty": 1, "weight": 2 },
+    { "name": "Quiver of arrows", "note": "20", "qty": 1, "weight": 1 },
+    { "name": "Hand axe", "qty": 1, "weight": 2 },
+    { "name": "Waxed leather coat", "qty": 1, "weight": 10 },
+    { "name": "Traveller's pack", "qty": 1, "weight": 5 },
+    { "name": "Trail rations", "note": "days", "qty": 4, "weight": 1.5 },
+    { "name": "Healing draught", "qty": 2, "weight": 0.5 },
+    { "name": "Hooded lantern", "qty": 1, "weight": 2 }
+  ],
+  "capacity": 120,
+  "weightUnit": "lb",
+  "powers": [
+    { "name": "Marked Quarry", "kind": "Warden", "cost": "1 focus", "text": "Name one creature you can see. Your arrows find it more easily, and you always know which way it went." },
+    { "name": "Road-wise", "kind": "Ancestry", "text": "You and your companions lose no time to bad weather while you travel along a road or a drove." },
+    { "name": "Thornwall", "kind": "Spell", "cost": "2 focus", "text": "Raise a hedge of briar across a path. It lasts until dawn and slows anything that tries to cross." }
+  ],
+  "notes": "Tracking a wyvern near the north ridge. Owes a favour to the ferryman at Marlow Ford.",
+  "portrait": true,
+  "theme": "parchment",
+  "paper": "a4",
+  "lang": "en"
+}

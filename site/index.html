@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Charsheet · Describe your tabletop character, get a printable character sheet.</title>
+<meta name="description" content="Describe your tabletop character, get a printable character sheet. An open-source agent skill and zero-dependency Node CLI. Five themes, any system.">
+<link rel="canonical" href="https://isatimur.github.io/charsheet-md/">
+<meta name="theme-color" content="#f3e7cb">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Charsheet">
+<meta property="og:description" content="Describe your tabletop character, get a printable character sheet.">
+<meta property="og:url" content="https://isatimur.github.io/charsheet-md/">
+<meta property="og:image" content="https://isatimur.github.io/charsheet-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Charsheet: Describe your tabletop character, get a printable character sheet.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,700;9..144,800&amp;family=Cinzel:wght@600;700&amp;family=Source+Sans+3:wght@300;400;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="charsheet home"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><path d="M24 4 41 14v20L24 44 7 34V14Z"/><path d="M24 4 7 34h34ZM7 14l17 12 17-12M24 26v18"/></svg>charsheet</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#examples">Examples</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/isatimur/charsheet-md">GitHub</a></li>
+      </ul>
+    </nav>
+    <a class="chip" href="#install">&gt;_ npx github:isatimur/charsheet-md</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1>charsheet</h1>
+        <div class="orn-rule" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M24 4 41 14v20L24 44 7 34V14Z"/><path d="M24 4 7 34h34ZM7 14l17 12 17-12M24 26v18"/></svg></div>
+        <h2 class="pitch">Describe your tabletop character, get a printable character sheet.</h2>
+        <p class="lede">An agent skill and a zero-dependency CLI. Give it a character in plain words. It writes a small JSON file and prints two pages with boxes, trackers, an inventory and a power list. Any system.</p>
+        <div class="cta">
+          <a class="btn" href="https://github.com/isatimur/charsheet-md"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.300.7-1.600-2.600-.3-5.300-1.300-5.300-5.700 0-1.300.5-2.300 1.200-3.100-.1-.3-.5-1.500.1-3.100 0 0 1-.3 3.200 1.200a11 11 0 0 1 5.800 0c2.200-1.500 3.200-1.200 3.200-1.200.6 1.600.2 2.800.1 3.100.8.8 1.200 1.800 1.200 3.100 0 4.400-2.700 5.400-5.300 5.700.4.4.8 1.100.8 2.200v3.200c0 .3.2.7.8.6A11.500 11.500 0 0 0 12 .5Z"/></svg>View on GitHub</a>
+          <a class="btn btn-quiet" href="#install">Install the skill</a>
+        </div>
+      </div>
+      <div class="table" aria-label="Two pages of a printed character sheet on a wooden table">
+        <div class="cloth" aria-hidden="true"></div>
+        <div class="book" aria-hidden="true"></div>
+        <a class="sheet sheet-1" href="examples/wren-ashdown-parchment.html"><img src="shots/parchment-1.jpg" width="1588" height="2246" alt="Page 1 of the example character sheet in the parchment theme: oxblood ribbons, ability boxes, hit point tick boxes and skills"></a>
+        <a class="sheet sheet-2" href="examples/wren-ashdown-parchment.html"><img src="shots/parchment-2.jpg" width="1588" height="2248" alt="Page 2 of the same sheet: an inventory with a weight total, a power list and notes"></a>
+        <span class="die die-a" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+        <span class="die die-b" aria-hidden="true"><i></i><i></i></span>
+        <span class="die die-c" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="strip" aria-label="Key facts">
+    <div class="wrap">
+      <ul>
+        <li><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 14-10 10 10 10M32 14l10 10-10 10M28 8 20 40"/></svg>Open source</li>
+        <li><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><path d="m24 6 18 9-18 9-18-9ZM6 24l18 9 18-9M6 33l18 9 18-9"/></svg>Zero dependencies</li>
+        <li><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="16" width="32" height="24" rx="6"/><path d="M24 16V8M18 28v2M30 28v2M18 36h12"/><circle cx="24" cy="6" r="2"/></svg>Made for agents</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title">Three steps from idea to paper</h2>
+      <blockquote class="ask">“Make me a sheet for Wren, a marsh-folk warden, level 5. Brawn 16, Grace 18, Stamina 14. Longbow, hand axe, four days of rations. Parchment style.”</blockquote>
+      <ol class="steps">
+        <li><h3>Describe</h3><p>Tell your agent who the character is. It asks only for what is missing and never invents a score, an item or a power.</p></li>
+        <li><h3>Check</h3><p>The skill writes a JSON file and validates it. The engine works out modifiers, skill totals and the weight you carry.</p></li>
+        <li><h3>Print</h3><p>You pick a theme from a side-by-side preview. The skill renders the sheet and opens it. Print it or save it as PDF.</p></li>
+      </ol>
+      <ul class="facts">
+        <li><b>Any system.</b> You name the abilities and the modifier formula. The default is (score − 10) ÷ 2, rounded down.</li>
+        <li><b>Two pages, and more.</b> Long lists flow onto continuation pages. Nothing spills out of its box.</li>
+        <li><b>A blank sheet too.</b> Print empty boxes to fill by hand at the table.</li>
+        <li><b>Any script.</b> User text is escaped, and Arabic or Hebrew runs right to left.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="themes" class="band" aria-labelledby="themes-title">
+    <div class="wrap">
+      <h2 id="themes-title">Five themes, five typefaces</h2>
+      <p class="section-lede">Every image here is real output from the engine, page 1 of the same character. Open one to see the whole sheet.</p>
+      <div class="themes">
+        <figure>
+          <a href="examples/wren-ashdown-parchment.html"><img src="shots/parchment-1.jpg" width="1588" height="2246" loading="lazy" alt="Parchment theme: oxblood ribbons on aged vellum"></a>
+          <figcaption><b>Parchment</b>Vellum, oxblood ribbons, a fountain-pen hand.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/wren-ashdown-casefile.html"><img src="shots/casefile-1.jpg" width="1588" height="2246" loading="lazy" alt="Case file theme: a typed dossier with a red stamp title"></a>
+          <figcaption><b>Case file</b>A typed dossier with a red stamp.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/wren-ashdown-datapad.html"><img src="shots/datapad-1.jpg" width="1588" height="2246" loading="lazy" alt="Datapad theme: cut-corner panels in teal and amber"></a>
+          <figcaption><b>Datapad</b>Cut-corner panels, teal and amber.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/wren-ashdown-pulp.html"><img src="shots/pulp-1.jpg" width="1588" height="2246" loading="lazy" alt="Pulp theme: halftone yellow with thick outlines"></a>
+          <figcaption><b>Pulp</b>Halftone, thick outlines, loud lettering.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/wren-ashdown-fieldbook.html"><img src="shots/fieldbook-1.jpg" width="1588" height="2246" loading="lazy" alt="Field book theme: green ink, small caps and hairline rules"></a>
+          <figcaption><b>Field book</b>Green ink, small caps, hairline rules.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="examples" aria-labelledby="examples-title">
+    <div class="wrap">
+      <h2 id="examples-title">Example characters</h2>
+      <p class="section-lede">Every character is invented. Each opens as a real sheet in its own theme, and the blank sheets are there too.</p>
+      <ul class="examples">
+        <li><a href="examples/wren-ashdown-parchment.html"><b>Wren Ashdown</b><span>Hedge-warden · parchment · two pages</span></a></li>
+        <li><a href="examples/ilsa-voss-datapad.html"><b>Ilsa Voss</b><span>Salvage captain · datapad · rounded-to-nearest modifier</span></a></li>
+        <li><a href="examples/tobias-quill-casefile.html"><b>Tobias Quill</b><span>Night-shift reporter · case file · no modifier column</span></a></li>
+        <li><a href="examples/dot-marlowe-pulp.html"><b>Dot Marlowe</b><span>The Comet Courier · pulp · score is the modifier</span></a></li>
+        <li><a href="examples/hobb-larkspur-fieldbook.html"><b>Hobb Larkspur</b><span>Travelling apothecary · field book · five pages</span></a></li>
+        <li><a href="examples/salma-rayhani-parchment.html"><b>سلمى الريحاني</b><span>Herbalist · parchment · Arabic, right to left</span></a></li>
+        <li><a href="examples/blank-parchment.html"><b>Blank sheet</b><span>Empty boxes to fill by hand · parchment</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="install" class="band" aria-labelledby="install-title">
+    <div class="wrap">
+      <h2 id="install-title">Install</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/charsheet-md
+/plugin install charsheet-md@charsheet-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/charsheet-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/charsheet-md render character.json --out sheet.html</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. Playwright is optional, for PDF export.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark">charsheet</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/charsheet-md">Source on GitHub</a>. Names no game; every character and stat name is original.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

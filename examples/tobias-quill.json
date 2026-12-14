@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/charsheet-md/main/schema/charsheet-md.schema.json",
+  "name": "Tobias Quill",
+  "concept": "Night-shift reporter who sees too much",
+  "ancestry": "Harbour city native",
+  "calling": "Reporter",
+  "level": 2,
+  "abilities": [
+    { "name": "Nerve", "score": 3 },
+    { "name": "Cunning", "score": 4 },
+    { "name": "Grit", "score": 2 },
+    { "name": "Charm", "score": 3 }
+  ],
+  "modifier": "none",
+  "hp": { "max": 9, "current": 7 },
+  "stats": [
+    { "name": "Stress", "value": "2 of 6" },
+    { "name": "Cash", "value": "$31" }
+  ],
+  "trackers": [
+    { "name": "Film frames", "max": 12, "used": 4 },
+    { "name": "Favours owed", "max": 5, "used": 2 }
+  ],
+  "skills": [
+    { "name": "Interview", "rank": 3 },
+    { "name": "Shadowing", "rank": 2 },
+    { "name": "Photography", "rank": 2 },
+    { "name": "Lip-reading", "rank": 1 }
+  ],
+  "gear": [
+    { "name": "Press camera", "qty": 1, "weight": 4 },
+    { "name": "Notebook and pencil", "qty": 2, "weight": 0.2 },
+    { "name": "Hip flask", "qty": 1, "weight": 0.6 },
+    { "name": "Trench coat", "qty": 1, "weight": 2 }
+  ],
+  "capacity": 25,
+  "weightUnit": "lb",
+  "powers": [
+    { "name": "Deadline", "kind": "Trait", "cost": "1 stress", "text": "Finish a task in half the time. Then the next task takes twice as long." },
+    { "name": "Source in Every Bar", "kind": "Trait", "text": "Ask the table for one rumour about any place you have been before." }
+  ],
+  "notes": "The harbour fire was not an accident. Three names on the back of a bus ticket.",
+  "portrait": true,
+  "theme": "casefile",
+  "paper": "letter",
+  "lang": "en"
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/charsheet-md/main/schema/charsheet-md.schema.json",
+  "name": "سلمى الريحاني",
+  "concept": "عشّابة تجوب طرق القوافل القديمة",
+  "ancestry": "ابنة الواحة",
+  "calling": "عشّابة",
+  "level": 4,
+  "abilities": [
+    { "name": "القوة", "score": 9 },
+    { "name": "الرشاقة", "score": 14 },
+    { "name": "الصبر", "score": 13 },
+    { "name": "الفطنة", "score": 16 },
+    { "name": "الحضور", "score": 12 }
+  ],
+  "hp": { "max": 24, "current": 20 },
+  "stats": [
+    { "name": "الحماية", "value": "12" },
+    { "name": "السرعة", "value": "30" }
+  ],
+  "trackers": [
+    { "name": "أعشاب الشفاء", "max": 5, "used": 1 },
+    { "name": "قِرَب الماء", "max": 4, "used": 0 }
+  ],
+  "skills": [
+    { "name": "معرفة النباتات", "ability": "الفطنة", "rank": 3 },
+    { "name": "التتبّع", "ability": "الرشاقة", "rank": 1 },
+    { "name": "التفاوض", "ability": "الحضور", "rank": 2 }
+  ],
+  "gear": [
+    { "name": "منجل صغير", "qty": 1, "weight": 1 },
+    { "name": "حقيبة أعشاب", "qty": 1, "weight": 2 },
+    { "name": "خيمة خفيفة", "qty": 1, "weight": 4 },
+    { "name": "تمر مجفف", "note": "أيام", "qty": 5, "weight": 0.5 }
+  ],
+  "capacity": 60,
+  "weightUnit": "كغ",
+  "powers": [
+    { "name": "شاي الفجر", "kind": "قدرة", "cost": "عشبة واحدة", "text": "تعالج حليفًا من التعب. يستعيد قدرًا من نقاط الحياة عند أول ضوء." },
+    { "name": "درب النجوم", "kind": "سمة", "text": "تجد طريقك ليلًا ما دامت النجوم ظاهرة." }
+  ],
+  "notes": "تحمل رسالة إلى شيخ الواحة الشرقية. لا تفتحها.",
+  "labels": {
+    "title": "ورقة الشخصية", "name": "الاسم", "level": "المستوى", "concept": "الفكرة", "ancestry": "الأصل", "calling": "المهنة",
+    "abilities": "القدرات", "hp": "نقاط الحياة", "currentHp": "الحالية", "resources": "الموارد", "skills": "المهارات",
+    "inventory": "العتاد", "item": "الغرض", "qty": "العدد", "weight": "الوزن", "carried": "المحمول", "powers": "القوى",
+    "notes": "ملاحظات", "portrait": "الصورة", "continued": "تابع", "page": "صفحة"
+  },
+  "portrait": true,
+  "theme": "parchment",
+  "paper": "a4",
+  "lang": "ar"
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/charsheet-md/main/schema/charsheet-md.schema.json",
+  "name": "Ilsa Voss",
+  "concept": "Salvage captain of the tug Hollow Lantern",
+  "ancestry": "Belt-born",
+  "calling": "Pilot",
+  "level": 3,
+  "abilities": [
+    { "name": "Reflex", "score": 15 },
+    { "name": "Hull", "score": 11 },
+    { "name": "Savvy", "score": 14 },
+    { "name": "Nerve", "score": 17 },
+    { "name": "Tech", "score": 9 }
+  ],
+  "modifier": { "base": 10, "divisor": 2, "round": "nearest" },
+  "hp": { "max": 26, "current": 26 },
+  "stats": [
+    { "name": "Armour", "value": "3" },
+    { "name": "Thrust", "value": "5 hexes" },
+    { "name": "Credit", "value": "240 u" }
+  ],
+  "trackers": [
+    { "name": "Fuel cells", "max": 8, "used": 3 },
+    { "name": "Hull plates", "max": 6, "used": 0 },
+    { "name": "Luck", "max": 3, "used": 1 }
+  ],
+  "skills": [
+    { "name": "Piloting", "ability": "Reflex", "rank": 3 },
+    { "name": "Negotiation", "ability": "Savvy", "rank": 2 },
+    { "name": "Zero-g", "ability": "Hull", "rank": 2 },
+    { "name": "Engines", "ability": "Tech", "rank": 1 },
+    { "name": "Nav", "ability": "Savvy", "rank": 2 },
+    { "name": "Bluff", "ability": "Nerve", "rank": 1 }
+  ],
+  "gear": [
+    { "name": "Slug pistol", "qty": 1, "weight": 1.1 },
+    { "name": "Vac suit, patched", "qty": 1, "weight": 9 },
+    { "name": "Cutting torch", "qty": 1, "weight": 3.5 },
+    { "name": "Ration bricks", "qty": 6, "weight": 0.4 },
+    { "name": "Star charts, paper", "qty": 1, "weight": 0.8 },
+    { "name": "Tow cable", "note": "40 m", "qty": 1, "weight": 7 }
+  ],
+  "capacity": 40,
+  "weightUnit": "kg",
+  "powers": [
+    { "name": "Thread the Needle", "kind": "Pilot", "cost": "1 luck", "text": "Fly through a gap that should not fit your ship. Once per scene, the ship takes no damage from the first hazard." },
+    { "name": "Belt Cant", "kind": "Origin", "text": "You read and speak every dialect of the outer stations, and never need a translator." }
+  ],
+  "notes": "Owes 900 u to the dockmaster at Cask Station. The Hollow Lantern still hums at 40 percent thrust.",
+  "portrait": true,
+  "theme": "datapad",
+  "paper": "letter",
+  "lang": "en"
+}

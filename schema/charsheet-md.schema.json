@@ -1,0 +1,397 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/isatimur/charsheet-md/main/schema/charsheet-md.schema.json",
+  "title": "Charsheet character",
+  "description": "One tabletop character, rendered to a printable two-page sheet. System-agnostic: the user names the abilities and the numbers.",
+  "type": "object",
+  "required": [
+    "name"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string",
+      "maxLength": 80,
+      "description": "The character name.",
+      "minLength": 1
+    },
+    "concept": {
+      "type": "string",
+      "maxLength": 200,
+      "description": "One line that says who the character is."
+    },
+    "ancestry": {
+      "type": "string",
+      "maxLength": 60,
+      "description": "Free text: folk, species or origin."
+    },
+    "calling": {
+      "type": "string",
+      "maxLength": 60,
+      "description": "Free text: class, role or trade."
+    },
+    "level": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 99
+    },
+    "abilities": {
+      "type": "array",
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "score"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "maxLength": 16,
+            "minLength": 1
+          },
+          "score": {
+            "type": "integer",
+            "minimum": -20,
+            "maximum": 99
+          }
+        }
+      }
+    },
+    "modifier": {
+      "description": "How a score becomes a modifier: floor((score - base) / divisor) by default (base 10, divisor 2, round down). \"none\" hides the modifier column.",
+      "oneOf": [
+        {
+          "const": "none"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "base": {
+              "type": "number",
+              "default": 10
+            },
+            "divisor": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "default": 2
+            },
+            "round": {
+              "enum": [
+                "down",
+                "up",
+                "nearest"
+              ],
+              "default": "down"
+            }
+          }
+        }
+      ]
+    },
+    "hp": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "max"
+      ],
+      "properties": {
+        "max": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 999
+        },
+        "current": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 999
+        }
+      }
+    },
+    "stats": {
+      "type": "array",
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "value"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "maxLength": 20,
+            "minLength": 1
+          },
+          "value": {
+            "type": [
+              "string",
+              "number"
+            ]
+          }
+        }
+      }
+    },
+    "trackers": {
+      "type": "array",
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "max"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "maxLength": 30,
+            "minLength": 1
+          },
+          "max": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 20
+          },
+          "used": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 20
+          }
+        }
+      }
+    },
+    "skills": {
+      "type": "array",
+      "maxItems": 60,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "maxLength": 40,
+            "minLength": 1
+          },
+          "ability": {
+            "type": "string",
+            "maxLength": 16,
+            "description": "The name of an ability. Its modifier joins the rank."
+          },
+          "rank": {
+            "type": "integer",
+            "minimum": -20,
+            "maximum": 40
+          }
+        }
+      }
+    },
+    "gear": {
+      "type": "array",
+      "maxItems": 120,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "maxLength": 60,
+            "minLength": 1
+          },
+          "qty": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9999,
+            "default": 1
+          },
+          "weight": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 99999,
+            "description": "Weight of one item."
+          },
+          "note": {
+            "type": "string",
+            "maxLength": 60
+          }
+        }
+      }
+    },
+    "capacity": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "description": "The most the character can carry, in the weight unit."
+    },
+    "weightUnit": {
+      "type": "string",
+      "maxLength": 8,
+      "default": "lb"
+    },
+    "powers": {
+      "type": "array",
+      "maxItems": 60,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "text"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "maxLength": 50,
+            "minLength": 1
+          },
+          "kind": {
+            "type": "string",
+            "maxLength": 24
+          },
+          "cost": {
+            "type": "string",
+            "maxLength": 24
+          },
+          "text": {
+            "type": "string",
+            "maxLength": 400
+          }
+        }
+      }
+    },
+    "notes": {
+      "type": "string",
+      "maxLength": 2500,
+      "description": "Free notes. A blank line starts a paragraph."
+    },
+    "portrait": {
+      "type": "boolean",
+      "default": true,
+      "description": "Draw an empty portrait frame on page 1."
+    },
+    "labels": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Replace the printed words, for another language.",
+      "properties": {
+        "title": {
+          "type": "string",
+          "maxLength": 30
+        },
+        "name": {
+          "type": "string",
+          "maxLength": 30
+        },
+        "level": {
+          "type": "string",
+          "maxLength": 30
+        },
+        "concept": {
+          "type": "string",
+          "maxLength": 30
+        },
+        "ancestry": {
+          "type": "string",
+          "maxLength": 30
+        },
+        "calling": {
+          "type": "string",
+          "maxLength": 30
+        },
+        "abilities": {
+          "type": "string",
+          "maxLength": 30
+        },
+        "hp": {
+          "type": "string",
+          "maxLength": 30
+        },
+        "currentHp": {
+          "type": "string",
+          "maxLength": 30
+        },
+        "resources": {
+          "type": "string",
+          "maxLength": 30
+        },
+        "skills": {
+          "type": "string",
+          "maxLength": 30
+        },
+        "inventory": {
+          "type": "string",
+          "maxLength": 30
+        },
+        "item": {
+          "type": "string",
+          "maxLength": 30
+        },
+        "qty": {
+          "type": "string",
+          "maxLength": 30
+        },
+        "weight": {
+          "type": "string",
+          "maxLength": 30
+        },
+        "carried": {
+          "type": "string",
+          "maxLength": 30
+        },
+        "powers": {
+          "type": "string",
+          "maxLength": 30
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 30
+        },
+        "portrait": {
+          "type": "string",
+          "maxLength": 30
+        },
+        "continued": {
+          "type": "string",
+          "maxLength": 30
+        },
+        "page": {
+          "type": "string",
+          "maxLength": 30
+        }
+      }
+    },
+    "theme": {
+      "enum": [
+        "parchment",
+        "casefile",
+        "datapad",
+        "pulp",
+        "fieldbook"
+      ],
+      "default": "parchment"
+    },
+    "paper": {
+      "enum": [
+        "a4",
+        "letter"
+      ],
+      "default": "a4"
+    },
+    "lang": {
+      "type": "string",
+      "pattern": "^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$",
+      "default": "en",
+      "description": "BCP 47 language tag. Arabic, Hebrew, Persian and Urdu set the page right to left."
+    }
+  }
+}
